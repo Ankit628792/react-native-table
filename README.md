@@ -1,4 +1,4 @@
-# @tablet/react-native-table
+# @ankit628792/react-native-table
 
 A dynamic and customizable React Native table component with sorting, filtering, and drag-and-drop functionality. This package provides a powerful and flexible table solution for React Native applications.
 
@@ -17,9 +17,9 @@ A dynamic and customizable React Native table component with sorting, filtering,
 ## Installation
 
 ```bash
-npm install @tablet/react-native-table
+npm install @ankit628792/react-native-table
 # or
-yarn add @tablet/react-native-table
+yarn add @ankit628792/react-native-table
 ```
 
 ### Dependencies
@@ -40,7 +40,7 @@ And the following dependencies:
 ```tsx
 import React from 'react';
 import { View, Text } from 'react-native';
-import { DynamicTable } from '@tablet/react-native-table';
+import { DynamicTable } from '@ankit628792/react-native-table';
 
 interface User {
   id: number;
@@ -81,7 +81,7 @@ export default MyComponent;
 ```tsx
 import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
-import { DynamicTable } from '@tablet/react-native-table';
+import { DynamicTable } from '@ankit628792/react-native-table';
 
 interface Product {
   id: number;
@@ -199,7 +199,7 @@ const styles = StyleSheet.create({
 ```tsx
 import React, { useState } from 'react';
 import { View, Text } from 'react-native';
-import { DynamicTable } from '@tablet/react-native-table';
+import { DynamicTable } from '@ankit628792/react-native-table';
 
 interface Task {
   id: number;
@@ -306,7 +306,7 @@ export type {
   Column,
   CustomStyle,
   DynamicTableProps,
-} from '@tablet/react-native-table';
+} from '@ankit628792/react-native-table';
 ```
 
 ## Contributing

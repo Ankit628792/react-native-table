@@ -1,5 +1,5 @@
 {
-  "name": "@tablet/react-native-table",
+  "name": "@ankit628792/react-native-table",
   "version": "1.0.0",
   "description": "A dynamic and customizable React Native table component with sorting, filtering, and drag-and-drop functionality",
   "main": "dist/index.js",
@@ -9,10 +9,6 @@
     "dist/",
     "src/",
     "README.md",
-    "package.json",
-    "metro.config.js",
-    "svg.d.ts",
-    "tsconfig.json",
     "LICENSE"
   ],
   "scripts": {
