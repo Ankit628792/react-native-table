@@ -1,0 +1,7 @@
+node_modules/
+*.log
+*.tsbuildinfo
+example/
+metro.config.js
+.git/
+.gitignore 
